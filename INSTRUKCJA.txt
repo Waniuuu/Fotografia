@@ -1,0 +1,20 @@
+WANIU PHOTOGRAPHY — ZAKTUALIZOWANA STRONA (V2)
+
+Zmiany:
+- Zdjęcie główne zmienione na images/glowne.jpg
+- Sekcja portfolio podpięta pod pliki:
+  - images/eventy.jpg
+  - images/portrety.jpg
+  - images/okolicznosciowe.jpg
+- Sekcja „O mnie” podpięta pod images/o-mnie.jpg
+- Style .photo-box z object-fit: cover i płynnym powiększeniem po najechaniu
+
+Co zrobić przed wrzuceniem na Netlify:
+1. Rozpakuj archiwum.
+2. Wrzuć swoje zdjęcia do folderu waniu_photography/images/ z dokładnymi nazwami:
+   - glowne.jpg
+   - eventy.jpg
+   - portrety.jpg
+   - okolicznosciowe.jpg
+   - o-mnie.jpg (opcjonalnie, jeśli chcesz zdjęcie w sekcji „O mnie”)
+3. Otwórz index.html, żeby sprawdzić wygląd, albo wrzuć folder waniu_photography na Netlify.
